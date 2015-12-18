@@ -1,5 +1,5 @@
--[Feedplat](https://github.com/For-W-C/Unified-Web-Browser-Analysis-Tool/wiki/IE-%EC%8B%A0%EB%B2%84%EC%A0%84-%EB%A1%9C%EA%B7%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%BB%AC%EB%9F%BC-%ED%95%B4%EC%84%9D#feedplat) 
--[History](https://github.com/For-W-C/Unified-Web-Browser-Analysis-Tool/wiki/IE-%EC%8B%A0%EB%B2%84%EC%A0%84-%EB%A1%9C%EA%B7%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%BB%AC%EB%9F%BC-%ED%95%B4%EC%84%9D#history)
+-[Feedplat](https://github.com/For-W-C/Unified-Web-Browser-Analysis-Tool/wiki/IE-%EC%8B%A0%EB%B2%84%EC%A0%84-%EB%A1%9C%EA%B7%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%BB%AC%EB%9F%BC-%ED%95%B4%EC%84%9D#feedplat)<br>
+-[History](https://github.com/For-W-C/Unified-Web-Browser-Analysis-Tool/wiki/IE-%EC%8B%A0%EB%B2%84%EC%A0%84-%EB%A1%9C%EA%B7%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%BB%AC%EB%9F%BC-%ED%95%B4%EC%84%9D#history)<br>
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 # Feedplat
 **EntryId** 
